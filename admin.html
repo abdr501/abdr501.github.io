@@ -29,7 +29,7 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Cpath d=%22M6 14a4 4 0 0 1 4-4h14l6 6h24a4 4 0 0 1 4 4v34a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z%22 fill=%22%23d9a441%22/%3E%3Cpath d=%22M6 26a4 4 0 0 1 4-4h44a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H10a4 4 0 0 1-4-4z%22 fill=%22%23f0c36a%22/%3E%3Crect x=%2214%22 y=%2230%22 width=%2222%22 height=%224%22 rx=%222%22 fill=%22%238a5a12%22 opacity=%22.55%22/%3E%3Crect x=%2214%22 y=%2238%22 width=%2216%22 height=%224%22 rx=%222%22 fill=%22%238a5a12%22 opacity=%22.55%22/%3E%3Ccircle cx=%2243%22 cy=%2242%22 r=%228%22 fill=%22%23fff%22 fill-opacity=%22.85%22 stroke=%22%232f55b8%22 stroke-width=%223.5%22/%3E%3Cpath d=%22M49 48l7 7%22 stroke=%22%232f55b8%22 stroke-width=%224.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&amp;display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"></noscript>
 <style>
 
 /* ===== صور المشاريع: كومة صور مبعثرة ===== */
@@ -832,6 +832,30 @@ html.file-lock,html.file-lock body{height:100%;overflow:hidden;overscroll-behavi
 .rv-tbl{margin:0 0 14px;overflow-x:auto}.rv-tbl table{width:100%;border-collapse:collapse;font-size:14px}.rv-tbl th,.rv-tbl td{padding:6px 10px;border:1px solid rgba(255,255,255,.25);text-align:right}.rv-tbl th{color:#b4caff}
 /* المنشور المفتوح يغطي القائمة الجانبية */
 @media (max-width:1279px){.rv.rv{z-index:300}}
+/* خط أوضح: عناوين عريضة ونص أكبر */
+.pg h1,.pg h2,.tl h2,.gx h2{font-weight:700!important;line-height:1.45}
+.scene .hd h1{font-size:clamp(34px,6vw,52px)!important}
+.scene .hd p{font-size:clamp(17px,2.2vw,20px)!important;color:#c3cad6!important;margin-top:12px!important}
+.hn a{font-size:16px;font-weight:600}
+.tl-hd p{font-size:18px;color:#c3cad6}
+.rv-p h3{font-weight:700}
+.rv-p p,.rv-p ul,.rv-p ol{font-size:17px}
+body,.pg{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html:not(.file-lock) #main{padding-top:48px!important}
+/* الدرون */
+.drone{position:fixed;left:0;top:0;width:66px;height:66px;margin:-33px 0 0 -33px;z-index:9000;pointer-events:none;opacity:0;transition:opacity .4s;filter:drop-shadow(0 14px 10px rgba(0,0,0,.45))}
+.drone.on{opacity:1}
+.dr-beam,.dr-spot{position:fixed;left:0;top:0;z-index:8999;pointer-events:none;opacity:0;transition:opacity .4s;mix-blend-mode:screen}
+.dr-beam{width:0;height:0;transform-origin:0 0;background:rgba(160,190,255,.40);-webkit-mask-image:conic-gradient(from 90deg at 0 50%,#000 0deg,transparent 14deg,transparent 346deg,#000 360deg),linear-gradient(90deg,#000 20%,transparent 96%);-webkit-mask-composite:source-in;mask-image:conic-gradient(from 90deg at 0 50%,#000 0deg,transparent 14deg,transparent 346deg,#000 360deg),linear-gradient(90deg,#000 20%,transparent 96%);mask-composite:intersect}
+.dr-spot{width:130px;height:130px;margin:-65px 0 0 -65px;border-radius:50%;background:radial-gradient(closest-side,rgba(160,190,255,.20),rgba(140,175,255,.11) 35%,rgba(122,162,255,.04) 65%,transparent)}
+.dr-beam.on,.dr-spot.on{opacity:1}
+.drone svg{display:block;width:100%;height:100%;overflow:visible}
+.drone .pr{transform-box:fill-box;transform-origin:center;animation:drSpin .28s linear infinite}
+.drone .led{animation:drBlink 1.6s ease-in-out infinite}
+@keyframes drSpin{to{transform:rotate(360deg)}}
+@keyframes drBlink{50%{opacity:.25}}
+html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opacity:0}
+@media print,(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.drone,.dr-beam,.dr-spot{display:none}}
 /* الحركة المستمرة تتوقف خارج الشاشة */
 .anim-off *,.anim-off *::before,.anim-off *::after{animation-play-state:paused!important}
 </style>
@@ -839,16 +863,12 @@ html.file-lock,html.file-lock body{height:100%;overflow:hidden;overscroll-behavi
 <body>
 <div class="pg" dir="rtl" style="min-height: 800px; box-sizing: border-box; overflow-x: clip; display: flex; flex-direction: column; background: #0e1013; color: #e8ebf0; font-family: 'IBM Plex Sans Arabic', sans-serif; line-height: 1.7">
 <a class="sk" href="#main">تخطَّ إلى المحتوى</a>
-<header class="hdr" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 32px">
-<span style="font-size: 17px; font-weight: 600">عبدالرحمن العنزي</span>
-<nav class="hn" aria-label="أقسام الموقع"><a href="#main">الملف</a><a href="#map">خريطة التحقيق</a><a href="#room">غرفة الأدلة</a><a href="#contact">تواصل</a></nav>
-<span dir="ltr" style="display: flex; align-items: center; gap: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #9aa3b2"><span style="width: 7px; height: 7px; border-radius: 50%; background: #7aa2ff"></span>CASE 001</span>
-</header>
+
 <main id="main" style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px 20px 48px">
 <div class="scene" style="width: 100%; max-width: 860px">
 <div class="ot"><h2 style="margin: 0; font-size: 30px; font-weight: 300">اختر ملفاً</h2></div>
 <div class="desk">
-<div class="hd"><h1 style="margin: 0; font-size: 40px; font-weight: 300" data-bt="من هو {site.name}؟"></h1><p style="margin: 8px 0 0; color: #9aa3b2; font-size: 16px">الإجابة داخل ملف التحقيق.</p></div>
+<div class="hd"><h1 style="margin: 0; font-size: 40px; font-weight: 300" ><span style="font-weight:400">من هو</span> <span data-bt="{site.name}"></span><span style="font-weight:400">؟</span></h1><p style="margin: 8px 0 0; color: #9aa3b2; font-size: 16px">الإجابة داخل ملف التحقيق.</p></div>
 <button type="button" class="fb" tabindex="-1" aria-hidden="true">
 <span style="position: absolute; top: 0; right: 0; width: 150px; height: 40px; border-radius: 12px 12px 0 0; background: #252b35"></span>
 <span style="position: absolute; top: 26px; right: 0; left: 0; bottom: 0; border-radius: 12px 0 12px 12px; background: #252b35"></span>
@@ -1935,7 +1955,7 @@ function render(){
  $('[data-tpl=contact]').innerHTML=D.site.contact.map(ctRow).join('');
  const T=D.timeline;
  $$('.tl-card').forEach(e=>e.remove());
- $('[data-tpl=timeline]').insertAdjacentHTML('beforeend',T.map((t,k)=>`<article class="tl-card c${k%6+1}${t.now?' now':''}" style="--x:${XS[k%6]}%;--w:72%;--r:${RS[k%6]}deg;--k:${k}"><span class="tl-pinx${t.now?' now':''}" aria-hidden="true"><span class="tl-ring"></span><span class="tl-ring r2"></span></span><div class="tl-top"><span dir="ltr" class="tl-no">EVIDENCE ${String(k+1).padStart(2,'0')}</span><span${t.now?'':' dir="ltr"'}>${E(t.when)}</span></div><h3>${E(t.title)}</h3><p>${E(t.text)}</p><div class="tl-chips">${(t.chips||[]).map(c=>`<span>${E(c)}</span>`).join('')}</div></article>`).join(''));
+ $('[data-tpl=timeline]').insertAdjacentHTML('beforeend',T.map((t,k)=>`<article class="tl-card c${k%6+1}${t.now?' now':''}" style="--x:${XS[k%6]}%;--w:72%;--r:${RS[k%6]}deg;--k:${k}"><span class="tl-pinx${t.now?' now':''}" aria-hidden="true"><span class="tl-ring"></span><span class="tl-ring r2"></span></span><div class="tl-top"><span dir="ltr" class="tl-no">EVIDENCE ${k===T.length-1?'...':String(k+1).padStart(2,'0')}</span><span${t.now?'':' dir="ltr"'}>${E(t.when)}</span></div><h3>${E(t.title)}</h3><p>${E(t.text)}</p><div class="tl-chips">${(t.chips||[]).map(c=>`<span>${E(c)}</span>`).join('')}</div></article>`).join(''));
  notebook(T.length);strings();extras()}
 function notebook(nT){const N=D.notebook,pg=N.pages||[],nl=Math.ceil(pg.length/2)+1,ln=a=>(a||[]).map(x=>`<span class="nbi">${x===''?'&nbsp;':E(x)}</span>`).join('');
  const side=(p,n,back)=>`<span class="nbp">${p?`<b class="nbt">${E(p.title)}</b>${ln(p.lines)}`:''}</span>${p?`<i class="nbn${back?' r':''}">${n}</i>`:''}`;
@@ -3870,6 +3890,61 @@ App.admin={show,toggle,save,KEY,build,exportHtml,dirty};
 hash();
 };
 document.readyState==='loading'?document.addEventListener('DOMContentLoaded',init):init();
+})();
+</script>
+<script id="drone-js">
+/* درون يتبع المؤشر بنعومة */
+(function(){
+if(!matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)').matches)return;
+const rotor=(x,y)=>`<circle cx="${x}" cy="${y}" r="15" fill="rgba(122,162,255,.10)" stroke="#8b95a7" stroke-width="1.5"/><g class="pr"><circle cx="${x}" cy="${y}" r="13" fill="none"/><path d="M${x-13} ${y}h26" stroke="#c9d0dc" stroke-width="2.5" stroke-linecap="round"/></g><circle cx="${x}" cy="${y}" r="3" fill="#e8ebf0"/>`;
+const d=document.createElement('div');
+d.className='drone';d.setAttribute('data-rt','');d.setAttribute('aria-hidden','true');
+d.innerHTML=`<svg viewBox="0 0 100 100"><path d="M22 22L78 78M78 22L22 78" stroke="#667085" stroke-width="6" stroke-linecap="round"/>${rotor(20,20)}${rotor(80,20)}${rotor(20,80)}${rotor(80,80)}<rect x="34" y="32" width="32" height="36" rx="11" fill="#303743" stroke="#8b95a7" stroke-width="1.5"/><circle cx="50" cy="47" r="8" fill="#0e1013" stroke="#7aa2ff" stroke-width="2"/><circle cx="50" cy="47" r="2.6" fill="#b4caff"/><circle class="led" cx="50" cy="61" r="2.4" fill="#7aa2ff"/></svg>`;
+const mk=c=>{const e=document.createElement('div');e.className=c;e.setAttribute('data-rt','');e.setAttribute('aria-hidden','true');return e};
+const beam=mk('dr-beam'),spot=mk('dr-spot');
+document.body.append(beam,spot,d);
+const all=[d,beam,spot];
+let mx=0,my=0,idle=0;
+/* عند توقف المؤشر: موقف عشوائي حوله، داخل حدود الشاشة */
+function park(){
+ for(let i=0;i<20;i++){
+  const a=Math.random()*Math.PI*2,r=90+Math.random()*70,px=mx+Math.cos(a)*r,py=my+Math.sin(a)*r;
+  if(px>40&&px<innerWidth-40&&py>40&&py<innerHeight-40){tx=px;ty=py;return}}}
+let tx=0,ty=0,x=0,y=0,vx0=0,vy0=0,tilt=0,raf=0,last=0,seen=false,parked=false,inside=false,speed=0,prevT=0;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+/* تخميد حرج: يتسارع ويتباطأ بنعومة دون قفزات أو ارتداد */
+function damp(c,t,v,dt){
+ /* كلما أسرع المؤشر قصر زمن اللحاق: من .3 ث إلى .09 ث */
+ const w=2/(.3-.21*clamp((speed-300)/2200,0,1)),k=w*dt,e=1/(1+k+.48*k*k+.235*k*k*k);
+ const d=clamp(c-t,-900,900),goal=c-d,tmp=(v+w*d)*dt;
+ return [goal+(d+tmp)*e,(v-w*tmp)*e]}
+function frame(t){
+ const dt=clamp((t-last)/1000,0,.033);last=t;
+ [x,vx0]=damp(x,tx,vx0,dt);[y,vy0]=damp(y,ty,vy0,dt);
+ speed*=Math.exp(-dt*3);
+ tilt+=(clamp(vx0*.012,-10,10)-tilt)*Math.min(1,dt*8);
+ d.style.transform=`translate3d(${x}px,${y+Math.sin(t/420)*3}px,0) rotate(${tilt}deg)`;
+ const by=y+Math.sin(t/420)*3,vx=mx-x,vy=my-by;
+ const len=Math.hypot(vx,vy)*1.12,bh=len*.6;
+ beam.style.width=len+'px';beam.style.height=bh+'px';
+ beam.style.transform=`translate3d(${x}px,${by}px,0) rotate(${Math.atan2(vy,vx)}rad) translateY(-50%)`;
+ spot.style.transform=`translate3d(${mx}px,${my}px,0)`;
+ raf=requestAnimationFrame(frame)}
+/* فوق المؤشر باليمين، ولا يخرج عن الشاشة */
+const follow=()=>{tx=clamp(mx+52,36,innerWidth-36);ty=clamp(my-52,36,innerHeight-36)};
+addEventListener('pointermove',e=>{
+ if(e.pointerType==='touch')return;
+ const moved=Math.hypot(e.clientX-mx,e.clientY-my);
+ /* نتجاهل الأحداث بلا حركة حقيقية (تمرير الصفحة أو اهتزاز المؤشر) */
+ if(inside&&(moved<1||(parked&&moved<8)))return;
+ const gap=e.timeStamp-prevT;prevT=e.timeStamp;
+ /* سرعة المؤشر (بكسل/ثانية) مع تنعيم القراءة */
+ if(inside&&!parked&&gap<120)speed+=(Math.min(4000,moved*1000/Math.max(gap,8))-speed)*.35;
+ mx=e.clientX;my=e.clientY;parked=false;follow();
+ if(!inside){inside=true;if(!seen){seen=true}x=tx;y=ty;vx0=vy0=0}
+ clearTimeout(idle);idle=setTimeout(()=>{parked=true;park()},2500);
+ all.forEach(n=>n.classList.add('on'));if(!raf){last=performance.now();raf=requestAnimationFrame(frame)}},{passive:true});
+document.documentElement.addEventListener('mouseleave',()=>{inside=false;clearTimeout(idle);all.forEach(n=>n.classList.remove('on'))});
 })();
 </script>
 <script id="capture-js">
