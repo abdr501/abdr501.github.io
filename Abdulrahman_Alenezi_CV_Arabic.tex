@@ -1,0 +1,105 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[a4paper,margin=0.55in]{geometry}
+\usepackage[bidi=basic,layout=lists.tabular]{babel}
+\babelprovide[import,main]{arabic}
+\babelprovide[import]{english}
+\babelfont{rm}[Renderer=HarfBuzz]{IBM Plex Sans Arabic}
+\usepackage{titlesec,enumitem,xcolor,parskip,graphicx,tikz}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\en}[1]{\foreignlanguage{english}{#1}}
+\pagestyle{empty}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{2.5pt}{3pt}
+\setlist[itemize]{leftmargin=*,itemsep=0pt,topsep=0.3pt,parsep=0pt,partopsep=0pt}
+\begin{document}
+\fontsize{9.1}{10.9}\selectfont\lineskiplimit=-4pt
+\begin{otherlanguage}{english}%
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=north west,inner sep=0pt] at ([xshift=0.55in-0.32cm,yshift=-0.55in+0.5cm]current page.north west)
+    {\href{https://abdr501.github.io}{\begin{tabular}{@{}c@{}}\includegraphics[width=2.6cm]{qr_site.png}\\[-3pt]{\fontsize{7.5}{8}\selectfont abdr501.github.io}\end{tabular}}};
+\end{tikzpicture}%
+\end{otherlanguage}
+
+
+
+\begin{center}
+{\fontsize{19}{24}\selectfont\bfseries عبدالرحمن العنزي}\\
+المدينة المنورة، المملكة العربية السعودية \en{|} \en{\href{mailto:abdulrahman.alenezi.0x@gmail.com}{abdulrahman.alenezi.0x@gmail.com}}\\
+\en{\href{https://www.linkedin.com/in/abdulrahman-alenezi}{linkedin.com/in/abdulrahman-alenezi} | \href{https://github.com/abdr501}{github.com/abdr501}}
+\end{center}
+
+\section*{الملخص المهني}
+خريج تقنية شبكات الحاسب بمعدل \textbf{4.95 من 5}، أبحث عن وظيفة فني شبكات أو دعم فني أو مشغّل مركز عمليات الشبكة (\en{NOC}) أو مهندس شبكات مبتدئ. لدي خبرة عملية في سويتشات وراوترات \en{Cisco}، والجدار الناري \en{Palo Alto}، والسيرفرات، ولحام الألياف الضوئية، والتمديدات، وكاميرات المراقبة، وهواتف \en{VoIP}، وشاركت في حصر \textbf{527 كاميرا}. أستعد حالياً لاختباري \en{CCNA} و\en{RHCSA}.
+
+\section*{الخبرات}
+\textbf{تدريب تعاوني في الشبكات والبنية التحتية -- جامعة طيبة} \hfill سبتمبر -- ديسمبر 2026\\
+المدينة المنورة
+\begin{itemize}
+\item المشاركة في حصر \textbf{527 كاميرا}، وتسجيل حالة كل كاميرا وموقعها وصورتها في تطبيق.
+\item تركيب وتشغيل وإصلاح أعطال أكثر من \textbf{40 كاميرا \en{IP}} وأكثر من \textbf{5 هواتف \en{VoIP}}.
+\item نشر \textbf{خادمي تسجيل \en{NVR}} (\en{Ubuntu} و\en{Windows Server}) باستخدام \en{Frigate} على \en{Docker} مع دمج وحدات التخزين بواسطة \en{MergerFS}.
+\item العمل على سويتشات وراوترات \en{Cisco} وجدار ناري \en{Palo Alto}، والتطبيق في بيئة افتراضية، وتهيئة السيرفرات.
+\item لحام الألياف الضوئية، وتمديد الكيابل وتجهيز أطرافها، وتنظيم الكبائن.
+\item تركيب واختبار أكثر من \textbf{15 نقطة شبكة}، ونقطة وصول واحدة، وهوائيين.
+\item التأكد من اتصال أجهزة الموظفين والمؤتمرات بالشبكة، والتعرف على مركز البيانات.
+\end{itemize}
+\vspace{2pt}
+\textbf{مساعد دعم فني (طالب) -- الكلية التقنية بالمدينة المنورة} \hfill 2024 -- 2026\\
+المدينة المنورة
+\begin{itemize}
+\item تشخيص وحل مشاكل الشبكة المتقدمة، ودعم الأجهزة والبرامج وأنظمة تقنية المعلومات.
+\item صيانة البنية التحتية التقنية للكلية ومعالجة أعطالها، والمساعدة في تطبيق تحسينات الأنظمة.
+\item تطوير واختبار وتحسين البرامج والمواقع وتطبيقات الويب.
+\item تقديم دورات تقنية وإرشاد عملي لمتدربي التعاوني الجدد.
+\end{itemize}
+
+\section*{التعليم}
+\textbf{دبلوم تقنية شبكات الحاسب} \hfill 2024 -- 2026\\
+المؤسسة العامة للتدريب التقني والمهني -- الكلية التقنية بالمدينة المنورة
+\begin{itemize}
+\item المعدل: \textbf{4.95 من 5} -- التوجيه والتبديل، إدارة \en{Windows Server} و\en{Linux}، أمن الشبكات.
+\item الأدوات: \en{EVE-NG, Cisco Packet Tracer, Wireshark, Nmap, VMware, KVM, Hyper-V, Proxmox}
+\end{itemize}
+
+\section*{المهارات التقنية}
+\begin{itemize}
+\item \textbf{الشبكات:} \en{Cisco IOS, VLANs/802.1Q, TCP/IP, Subnetting, OSPF, HSRP, DHCP, STP, AAA, SSH, IPSec VPN, Port Security}، استكشاف الأعطال، الجدار الناري \en{Palo Alto}
+\item \textbf{البنية التحتية:} التمديدات المهيكلة، لحام الألياف الضوئية، كاميرات \en{IP}، سنترال \en{Grandstream}، سويتشات \en{Ruijie}.
+\item \textbf{الأنظمة:} \en{Linux (Ubuntu, Fedora), Windows Server, Docker, Bash, Git, Virtualization}
+\item \textbf{البرمجة:} \en{Python, C\#, JavaScript, HTML, CSS, React, Next.js, WebRTC}
+\end{itemize}
+
+\section*{الشهادات والتدريب}
+\begin{itemize}
+\item أكاديمية سيسكو: منهج \en{CCNA} (جارٍ الاستعداد للاختبار) \hfill 2024 -- 2026
+\item \en{Red Hat}: منهج \en{RHCSA} (جارٍ الاستعداد للاختبار) \hfill 2025 -- 2026
+\item جامعة الملك عبدالعزيز ومايكروسوفت العربية: الذكاء الاصطناعي وتطبيقاته في رفع الإنتاجية وأتمتة الأعمال \hfill ديسمبر 2026\\
+8 ساعات: الذكاء الاصطناعي التوليدي، تطوير التطبيقات، أتمتة الأعمال، تحليل البيانات
+\item أكاديمية سيسكو: دورة الهاكر الأخلاقي \hfill يونيو 2026
+\item أكاديمية كاوست: الذكاء الاصطناعي (40 ساعة) \hfill يناير 2026
+\item \en{Coursera}: لغة \en{Python} (أكثر من 40 ساعة) \hfill نوفمبر 2025
+\item دروب: شهادات \en{Microsoft Office} \hfill 2024
+\end{itemize}
+
+\section*{المشاريع}
+\textbf{مشروع التخرج: تصميم شبكة مؤسسية} (\en{\underline{\href{https://github.com/abdr501/TVTC-College-Computer-Networks-Graduation}{GitHub}}}) \hfill مايو -- يونيو 2026
+\begin{itemize}
+\item تصميم ومحاكاة شبكة مؤسسية متعددة \en{VLAN} في \en{Cisco Packet Tracer}.
+\item تطبيق \en{OSPF, HSRP, DHCP, STP, AAA, IPSec VPN, VoIP (Dial Peer), SSH, Port Security}.
+\end{itemize}
+\textbf{مشاريع الويب وتجربة المستخدم} (\en{\underline{\href{https://abdr501.github.io}{Portfolio}}})
+\begin{itemize}
+\item تصميم واجهات متجاوبة في \en{Figma} و\en{Framer}، وبناء واختبار صفحات وتطبيقات ويب.
+\end{itemize}
+
+\section*{الإنجازات}
+\begin{itemize}
+\item \textbf{هاكاثون جامعة الملك فهد للبترول والمعادن:} ضمن أفضل 10 من أكثر من 600 مشارك.
+\item \textbf{هاكاثون الكلية التقنية:} \textbf{المركز الثاني} من أكثر من 20 مشاركاً.
+\item \textbf{هاكاثون الذكاء الاصطناعي بالمدينة المنورة (النسخة الثانية)، \en{powered by AWS}:} مشاركة، ديسمبر 2026.
+\item \textbf{خطاب شكر} من رئيس قسم التقنية على المساهمة في الدعم الفني وتشغيل الشبكة (متاح عند الطلب).
+\end{itemize}
+
+\section*{اللغات}
+\textbf{العربية} (اللغة الأم)، \textbf{الإنجليزية} (متوسط)
+\end{document}

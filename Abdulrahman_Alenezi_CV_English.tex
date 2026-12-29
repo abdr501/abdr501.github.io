@@ -1,0 +1,186 @@
+\documentclass[a4paper,10pt]{article}
+
+% ====================
+% Packages
+% ====================
+\usepackage[a4paper,margin=0.55in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{tikz}
+
+\definecolor{main}{RGB}{30,30,30}
+\pagestyle{empty}
+
+% Match the original CV typography
+\setmainfont[Scale=0.95]{IBM Plex Sans}
+
+% >>> EDIT THESE TWO LINES <<<
+\newcommand{\cvemail}{abdulrahman.alenezi.0x@gmail.com}
+
+% Compact section styling
+\titleformat{\section}
+{\large\bfseries\color{main}}
+{}
+{0em}{}
+[\titlerule]
+\titlespacing*{\section}{0pt}{2.5pt}{3pt}
+
+% Compact lists to keep the CV on one page
+\setlist[itemize]{
+    leftmargin=*,
+    itemsep=0pt,
+    topsep=0.3pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+% Project heading: title on the left, link(s) + date on the right
+\newcommand{\projectheading}[3]{%
+  \noindent\textbf{#1} #2 \hfill #3%
+  \vspace{-3pt}%
+}
+
+\begin{document}
+\fontsize{9.2}{10.3}\selectfont
+
+% QR code (portfolio) pinned to the top-right corner, with the site address under it
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=north east,inner sep=0pt]
+    at ([xshift=-0.55in+0.32cm,yshift=-0.55in+0.5cm]current page.north east)
+    {\href{https://abdr501.github.io}{\begin{tabular}{@{}c@{}}
+      \includegraphics[width=2.6cm]{qr_site.png}\\[-3pt]
+      {\fontsize{7.5}{8}\selectfont abdr501.github.io}
+    \end{tabular}}};
+\end{tikzpicture}
+
+% ====================
+% Header
+% ====================
+\begin{center}
+    {\fontsize{19}{21}\selectfont \textbf{Abdulrahman Alenezi}} \\
+    \vspace{2pt}
+    Medina, Saudi Arabia \,|\, \href{mailto:\cvemail}{\cvemail} \\
+    \vspace{1pt}
+    \href{https://www.linkedin.com/in/abdulrahman-alenezi}{linkedin.com/in/abdulrahman-alenezi} \,|\,
+    \href{https://github.com/abdr501}{github.com/abdr501}
+\end{center}
+
+% ====================
+% Professional Summary
+% ====================
+\section*{Professional Summary}
+Computer Networks graduate (GPA \textbf{4.95/5.00}) seeking a Network Technician, IT Support, NOC, or Junior Network Engineer role.
+Hands-on experience with Cisco switches and routers, Palo Alto firewalls, servers, fiber splicing, structured cabling, IP CCTV, and VoIP, including a
+survey of \textbf{527 cameras}. Currently preparing for CCNA and RHCSA.
+
+% ====================
+% Experience
+% ====================
+\section*{Experience}
+
+\noindent
+\textbf{Cooperative Training, Network \& IT Infrastructure --- Taibah University} \hfill Sep 2026 -- Dec 2026 \\
+\textit{Medina, Saudi Arabia}
+\begin{itemize}
+    \item Helped survey \textbf{527 cameras}, recording each one's status, location, and photo in an application.
+    \item Installed, operated, and troubleshot \textbf{40+ IP CCTV cameras} and \textbf{5+ VoIP phones}.
+    \item Deployed \textbf{2 NVR servers} (Ubuntu and Windows Server) running Frigate in Docker with MergerFS storage pooling.
+    \item Worked with physical Cisco switches and routers and Palo Alto firewalls, practiced in virtual labs, and configured servers.
+    \item Performed fiber splicing, cable pulling and termination, and rack organization.
+    \item Installed and tested \textbf{15+ network points}, \textbf{1 access point}, and \textbf{2 antennas}.
+    \item Verified network connectivity for staff and conferencing devices; gained exposure to data center operations.
+\end{itemize}
+
+\vspace{3pt}
+\noindent
+\textbf{IT Support Assistant (Student) --- Al Medina College of Technology} \hfill 2024 -- 2026 \\
+\textit{Medina, Saudi Arabia}
+\begin{itemize}
+    \item Diagnosed and resolved advanced network issues; supported hardware, software, and IT systems.
+    \item Maintained and troubleshot the college IT infrastructure and helped implement system improvements.
+    \item Developed, tested, and improved software, websites, and web applications.
+    \item Delivered technical training and practical guidance to new cooperative trainees.
+\end{itemize}
+
+% ====================
+% Education
+% ====================
+\section*{Education}
+\textbf{Diploma in Computer Networks Technology} \hfill Jun 2024 -- 2026 \\
+Technical and Vocational Training Corporation (TVTC) --- Al Medina College of Technology
+\begin{itemize}
+    \item GPA: \textbf{4.95 / 5.00} \quad | Routing \& Switching, Windows Server \& Linux Administration, Network Security
+    \item Tools: EVE-NG, Cisco Packet Tracer, Wireshark, Nmap, VMware, KVM, Hyper-V, Proxmox
+\end{itemize}
+
+% ====================
+% Technical Skills
+% ====================
+\section*{Technical Skills}
+\begin{itemize}
+    \item \textbf{Networking:} Cisco IOS, VLANs/802.1Q, TCP/IP, Subnetting, OSPF, HSRP, DHCP, STP, AAA, SSH, IPSec VPN, Port Security, Troubleshooting, Ethernet Cabling \& Termination, Fiber Splicing, Palo Alto Firewall
+    \item \textbf{Infrastructure:} Structured Cabling, CCTV/IP Cameras, VoIP/PBX (Grandstream), Ruijie Switching
+    \item \textbf{Systems:} Linux (Ubuntu, Fedora), Windows Server, Docker, Bash, Git, Virtualization
+    \item \textbf{Development:} Python, C\#, JavaScript, HTML, CSS, React, Next.js, WebRTC
+\end{itemize}
+
+% ====================
+% Certifications & Training
+% ====================
+\section*{Certifications \& Training}
+\begin{itemize}
+    \item Cisco Networking Academy --- CCNA coursework (exam in preparation) \hfill 2024 -- 2026
+    \item Red Hat --- RHCSA coursework (exam in preparation) \hfill 2025 -- 2026
+    \item King Abdulaziz University \& Microsoft Arabia --- AI Applications in Enhancing Productivity and Business Automation \hfill Dec 2026\\
+    8 hours: Generative AI, App Development, Business Automation, Data Analytics
+    \item Cisco Networking Academy --- Ethical Hacker course \hfill Jun 2026
+    \item KAUST Academy --- AI, 40-hour training certificate \hfill Jan 2026
+    \item Python (Coursera) --- 40+ hour training certificate \hfill Nov 2025
+    \item Doroob --- Microsoft Office certificates (Word, Excel, PowerPoint, Outlook) \hfill 2024
+\end{itemize}
+
+% ====================
+% Projects
+% ====================
+\section*{Projects}
+
+\projectheading
+{TVTC Graduation Project --- Enterprise Network Design}
+{\underline{\href{https://github.com/abdr501/TVTC-College-Computer-Networks-Graduation}{GitHub}}}
+{May 2026 -- Jun 2026}
+\begin{itemize}
+    \item Designed and simulated a multi-VLAN enterprise network in Cisco Packet Tracer.
+    \item Implemented OSPF, HSRP, DHCP, STP, AAA, IPSec VPN, VoIP (Dial Peer), SSH, and Port Security.
+\end{itemize}
+
+\projectheading
+{Web \& UI/UX Projects}
+{\underline{\href{https://abdr501.github.io}{Portfolio}}}
+{}
+\begin{itemize}
+    \item Designed responsive interfaces in Figma and Framer; built and tested web pages and web applications.
+\end{itemize}
+
+% ====================
+% Achievements
+% ====================
+\section*{Achievements}
+\begin{itemize}
+    \item \textbf{KFUPM Hackathon:} Top 10 out of \textbf{600+ participants}.
+    \item \textbf{Technical College Hackathon:} \textbf{2nd place} out of \textbf{20+ participants}.
+    \item \textbf{Madinah AI Hackathon (2nd Edition), powered by AWS:} Participant (Dec 2026).
+    \item \textbf{TVTC Appreciation Letter} from the Head of Technology Department, recognizing IT support and network operations contributions (available on request).
+\end{itemize}
+
+% ====================
+% Languages
+% ====================
+\section*{Languages}
+\textbf{Arabic} (Native), \textbf{English} (Intermediate)
+
+\end{document}
