@@ -708,6 +708,8 @@ button { -webkit-tap-highlight-color: transparent; }
 .pnl-fab{border-color:rgba(255,255,255,.3);background:rgba(0,0,0,.6);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);color:#fff}
 </style>
 <style id="arc-css">
+.lb,.rkm,.rkm.dr,.rv,.rv::before,.nbv-bg{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.pz,.pz *,.pz *::before,.pz *::after{animation-play-state:paused!important}
 .tl-photos{position:absolute;z-index:3;margin:0;top:calc(100% - 12px);left:14px;right:14px;pointer-events:none}
 .tl-stack{display:flex;direction:ltr;align-items:flex-start;gap:10px;width:100%;padding:0;border:0;background:none;font:inherit}
 .tl-photos.at-r .tl-stack{justify-content:flex-end}
@@ -1063,7 +1065,8 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
 </div></section>
 <footer class="ft" id="contact" data-tpl="footer"></footer>
 </div> 
-<script type="application/json" id="site-data">{
+<script type="application/json" id="site-data">
+{
  "archive": {
   "certs": [
    {
@@ -1074,16 +1077,33 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
     "note": "أنهيته بمشروع تخرج على Cisco Packet Tracer.",
     "img": "",
     "stats": [],
-    "relCase": "1",
+    "relCase": "3",
     "relLabel": "افتح ملف مشروع التخرج",
     "color": "#8e3b3b"
+   },
+   {
+    "k": "تدريب",
+    "t": "التدريب التعاوني",
+    "o": "جامعة طيبة",
+    "w": "2026",
+    "note": "من التركيب إلى حل الأعطال.",
+    "img": "",
+    "stats": [
+     "527 | كاميرا ضمن الحصر",
+     "40+ | كاميرا مراقبة",
+     "15+ | نقاط شبكة",
+     "5+ | هواتف VoIP"
+    ],
+    "relCase": "1",
+    "relLabel": "افتح ملف التدريب",
+    "color": "#9a5236"
    },
    {
     "k": "دورة",
     "t": "CCNA",
     "o": "أكاديمية Cisco",
     "w": "2024–2026",
-    "note": "",
+    "note": "منهج أكاديمية Cisco، وأستعد حالياً لاختبار الشهادة.",
     "img": "",
     "stats": [],
     "relCase": "",
@@ -1092,10 +1112,22 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
    },
    {
     "k": "دورة",
+    "t": "Red Hat Linux (RHCSA)",
+    "o": "دورات Red Hat",
+    "w": "2025–2026",
+    "note": "دورات تحضيرية، وأستعد حالياً لاختبار الشهادة.",
+    "img": "",
+    "stats": [],
+    "relCase": "",
+    "relLabel": "",
+    "color": "#6d4a8e"
+   },
+   {
+    "k": "دورة",
     "t": "Cisco Ethical Hacker",
     "o": "أكاديمية Cisco",
     "w": "يونيو 2026",
-    "note": "",
+    "note": "دورة في أساسيات الاختراق الأخلاقي.",
     "img": "",
     "stats": [],
     "relCase": "",
@@ -1104,27 +1136,15 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
    },
    {
     "k": "دورة",
-    "t": "Red Hat Linux (RHCSA)",
-    "o": "دورات Red Hat",
-    "w": "2025–2026",
-    "note": "",
+    "t": "الذكاء الاصطناعي في الإنتاجية وأتمتة الأعمال",
+    "o": "جامعة الملك عبدالعزيز ومايكروسوفت العربية",
+    "w": "ديسمبر 2026",
+    "note": "8 ساعات: الذكاء الاصطناعي التوليدي، تطوير التطبيقات، أتمتة الأعمال، تحليل البيانات.",
     "img": "",
     "stats": [],
     "relCase": "",
     "relLabel": "",
-    "color": "#6d4a8e"
-   },
-   {
-    "k": "شهادة",
-    "t": "Python",
-    "o": "Coursera",
-    "w": "نوفمبر 2025",
-    "note": "شهادة تدريب أكثر من 40 ساعة.",
-    "img": "",
-    "stats": [],
-    "relCase": "",
-    "relLabel": "",
-    "color": "#a96f28"
+    "color": "#2f5d8a"
    },
    {
     "k": "شهادة",
@@ -1139,16 +1159,16 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
     "color": "#27737a"
    },
    {
-    "k": "دورة",
-    "t": "الذكاء الاصطناعي في الإنتاجية وأتمتة الأعمال",
-    "o": "جامعة الملك عبدالعزيز ومايكروسوفت العربية",
-    "w": "ديسمبر 2026",
-    "note": "8 ساعات: الذكاء الاصطناعي التوليدي، تطوير التطبيقات، أتمتة الأعمال، تحليل البيانات.",
+    "k": "شهادة",
+    "t": "Python",
+    "o": "Coursera",
+    "w": "نوفمبر 2025",
+    "note": "شهادة تدريب أكثر من 40 ساعة.",
     "img": "",
     "stats": [],
     "relCase": "",
     "relLabel": "",
-    "color": "#2f5d8a"
+    "color": "#a96f28"
    },
    {
     "k": "شهادات",
@@ -1165,7 +1185,7 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
    {
     "k": "إنجاز",
     "t": "هاكاثون KFUPM",
-    "o": "",
+    "o": "جامعة الملك فهد للبترول والمعادن",
     "w": "",
     "note": "ضمن أفضل 10 من أكثر من 600 مشارك.",
     "img": "",
@@ -1177,7 +1197,7 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
    {
     "k": "إنجاز",
     "t": "هاكاثون الكلية التقنية",
-    "o": "",
+    "o": "الكلية التقنية",
     "w": "",
     "note": "المركز الثاني من أكثر من 20 مشاركاً.",
     "img": "",
@@ -1197,26 +1217,70 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
     "relCase": "",
     "relLabel": "",
     "color": "#3f7a56"
-   },
+   }
+  ],
+  "cases": [
    {
-    "k": "تدريب",
     "t": "التدريب التعاوني",
     "o": "جامعة طيبة",
     "w": "2026",
-    "note": "من التركيب إلى حل الأعطال.",
-    "img": "",
+    "problem": "شبكة جامعية تحتاج تركيب ومتابعة وإصلاح: كاميرات مراقبة، ونقاط شبكة، وهواتف VoIP، وأجهزة وخوادم.",
+    "did": [
+     "المشاركة في حصر 527 كاميرا، وتسجيل حالة كل كاميرا وموقعها وصورتها في تطبيق.",
+     "تركيب وتشغيل وإصلاح أعطال أكثر من 40 كاميرا IP وأكثر من 5 هواتف VoIP.",
+     "نشر خادمي NVR (Ubuntu و Windows Server) باستخدام Frigate على Docker مع MergerFS.",
+     "العمل على سويتشات وراوترات Cisco وجدار ناري Palo Alto، وتهيئة السيرفرات.",
+     "لحام الألياف الضوئية، وتمديد الكيابل، وتنظيم الكبائن.",
+     "تركيب أكثر من 15 نقطة شبكة، ونقطة وصول، وهوائيين.",
+     "التأكد من اتصال أجهزة الموظفين والمؤتمرات، والتعرف على مركز البيانات."
+    ],
+    "result": "عملت على كل مرحلة، من التركيب إلى حل الأعطال.",
+    "chips": [
+     "CCTV / IP",
+     "NVR",
+     "Cisco",
+     "Palo Alto",
+     "Fiber",
+     "Cabling",
+     "VoIP",
+     "Troubleshooting"
+    ],
     "stats": [
      "527 | كاميرا ضمن الحصر",
      "40+ | كاميرا مراقبة",
      "15+ | نقاط شبكة",
      "5+ | هواتف VoIP"
     ],
-    "relCase": "2",
-    "relLabel": "افتح ملف التدريب",
-    "color": "#9a5236"
-   }
-  ],
-  "cases": [
+    "proj": "1",
+    "projImg": true,
+    "linkLabel": "",
+    "posts": [],
+    "color": "#3f7a56"
+   },
+   {
+    "t": "مساعد دعم فني (طالب)",
+    "o": "الكلية التقنية بالمدينة المنورة",
+    "w": "2024–2026",
+    "problem": "فريق تقنية المعلومات في الكلية يحتاج مساندة في أعطال الشبكة والأجهزة والبرامج والأنظمة.",
+    "did": [
+     "تشخيص وحل مشاكل الشبكة المتقدمة، ودعم الأجهزة والبرامج والأنظمة.",
+     "صيانة البنية التحتية التقنية ومعالجة أعطالها، والمساعدة في تحسين الأنظمة.",
+     "تطوير واختبار وتحسين البرامج والمواقع وتطبيقات الويب.",
+     "تقديم دورات تقنية وإرشاد عملي لمتدربي التعاوني الجدد."
+    ],
+    "result": "خبرة يومية في الدعم الفني داخل بيئة تعليمية حقيقية.",
+    "chips": [
+     "IT Support",
+     "Troubleshooting",
+     "Networking"
+    ],
+    "stats": [],
+    "proj": "",
+    "projImg": false,
+    "linkLabel": "",
+    "posts": [],
+    "color": "#6d4a8e"
+   },
    {
     "t": "مشروع التخرج",
     "o": "الكلية التقنية · Cisco Packet Tracer",
@@ -1241,77 +1305,16 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
      "VoIP"
     ],
     "stats": [],
-    "proj": "1",
+    "proj": "2",
     "projImg": true,
     "linkLabel": "المشروع على GitHub ↗",
     "posts": [],
     "color": "#2f5d8a"
    },
    {
-    "t": "التدريب التعاوني",
-    "o": "جامعة طيبة",
-    "w": "2026",
-    "problem": "شبكة جامعية تحتاج تركيب ومتابعة وإصلاح: كاميرات مراقبة، ونقاط شبكة، وهواتف VoIP، وأجهزة وخوادم.",
-    "did": [
-     "المشاركة في حصر 527 كاميرا، وتسجيل حالة كل كاميرا وموقعها وصورتها في تطبيق.",
-     "تركيب وتشغيل وإصلاح أعطال أكثر من 40 كاميرا IP و5 هواتف VoIP أو أكثر.",
-     "نشر خادمي NVR (Ubuntu و Windows Server) باستخدام Frigate على Docker مع MergerFS.",
-     "العمل على سويتشات وراوترات Cisco وجدار ناري Palo Alto، وتهيئة السيرفرات.",
-     "لحام الألياف الضوئية، وتمديد الكيابل، وتنظيم الكبائن.",
-     "تركيب أكثر من 15 نقطة شبكة، ونقطة وصول، وهوائيين.",
-     "التأكد من اتصال أجهزة الموظفين والمؤتمرات، والتعرف على مركز البيانات."
-    ],
-    "result": "عملت على كل مرحلة، من التركيب إلى حل الأعطال.",
-    "chips": [
-     "CCTV / IP",
-     "NVR",
-     "Cisco",
-     "Palo Alto",
-     "Fiber",
-     "Cabling",
-     "VoIP",
-     "Troubleshooting"
-    ],
-    "stats": [
-     "527 | كاميرا ضمن الحصر",
-     "40+ | كاميرا مراقبة",
-     "15+ | نقاط شبكة",
-     "5+ | هواتف VoIP"
-    ],
-    "proj": "",
-    "projImg": false,
-    "linkLabel": "",
-    "posts": [],
-    "color": "#3f7a56"
-   },
-   {
-    "t": "مساعد دعم تقني",
-    "o": "الكلية التقنية بالمدينة المنورة",
-    "w": "2024–2026",
-    "problem": "فريق تقنية المعلومات في الكلية يحتاج مساندة في أعطال الشبكة والأجهزة والبرامج والأنظمة.",
-    "did": [
-     "تشخيص وحل مشاكل الشبكة المتقدمة، ودعم الأجهزة والبرامج والأنظمة.",
-     "صيانة البنية التحتية التقنية ومعالجة أعطالها، والمساعدة في تحسين الأنظمة.",
-     "تطوير واختبار وتحسين البرامج والمواقع وتطبيقات الويب.",
-     "تقديم دورات تقنية وإرشاد عملي لمتدربي التعاوني الجدد."
-    ],
-    "result": "خبرة يومية في الدعم الفني داخل بيئة تعليمية حقيقية.",
-    "chips": [
-     "IT Support",
-     "Troubleshooting",
-     "Networking"
-    ],
-    "stats": [],
-    "proj": "",
-    "projImg": false,
-    "linkLabel": "",
-    "posts": [],
-    "color": "#6d4a8e"
-   },
-   {
     "t": "موقع أطر التميز",
     "o": "استشارات إدارية · UI/UX",
-    "w": "",
+    "w": "2026",
     "problem": "جهة استشارات إدارية تحتاج موقعاً يعرض خدماتها ورؤيتها ومدوّنتها.",
     "did": [
      "تصميم واجهات متجاوبة باستخدام Figma و Framer، وبناء صفحات وتخطيطات ويب حديثة.",
@@ -1325,7 +1328,7 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
      "موقع ويب"
     ],
     "stats": [],
-    "proj": "2",
+    "proj": "3",
     "projImg": true,
     "linkLabel": "زيارة الموقع ↗",
     "posts": [],
@@ -1348,7 +1351,7 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
     "o": "الفرص",
     "type": "text",
     "body": [
-     "أبحث عن فرصة في الشبكات والدعم الفني."
+     "أبحث عن فرصة في الشبكات والبنية التحتية والدعم الفني."
     ],
     "chips": [
      "Network Technician",
@@ -1369,11 +1372,11 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
     "type": "text",
     "body": [
      "تتبّعت العطل حتى أصلحته. هذه طريقتي في العمل: أتتبع المشكلة من الكابل إلى البروتوكول.",
-     "وثائق داعمة مذكورة في سيرتي: خطاب شكر وتقدير من الكلية التقنية، وخطاب توصية من رئيس قسم التقنية.",
+     "وثيقة داعمة: خطاب شكر وتقدير من رئيس قسم التقنية بالكلية التقنية (متاح عند الطلب).",
      "القضية لم تُغلق بعد، والخيط مستمر نحو القضية التالية."
     ],
     "chips": [],
-    "btnLabel": "افتح السيرة الذاتية",
+    "btnLabel": "تواصل معي",
     "btnTo": "1",
     "color": "#6f7035"
    }
@@ -2058,7 +2061,8 @@ html:has(.rv.on) .drone,html:has(.rv.on) .dr-beam,html:has(.rv.on) .dr-spot{opac
    "thumb": "data:image/webp;base64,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"
   }
  }
-}</script>
+}
+</script>
 <script id="app-js">
 (()=>{'use strict';
 const D=JSON.parse(document.getElementById('site-data').textContent);
@@ -2167,7 +2171,7 @@ function strings(){const b=$('.tl-board'),s=$('.tl-strings');if(!b||!s)return;co
 async function loadPost(i){const p=D.posts[i],a=$(`.rv-p[data-i="${i}"] .rv-desc`);if(!p||!a||!p.file||a.dataset.f===p.file)return;a.dataset.f=p.file;
  try{const r=await fetch(p.file);if(!r.ok)throw 0;a.innerHTML=md(await r.text())}catch(e){/* file:// → النص المخزّن داخل الملف */}}
 window.App={D,res,md,render,loadPost,strings,cv:curCv,setCv:l=>{cvLang=l;paintCv()}};
-const boot=()=>{render();
+const boot=()=>{render();$$('img:not([loading])').forEach(i=>{i.loading='lazy';i.decoding='async'});
  document.addEventListener('click',async e=>{const m=e.target.closest('.pj-more');
   if(m){const o=m.previousElementSibling.classList.toggle('cl');m.textContent=o?'اقرأ المزيد':'عرض أقل';m.setAttribute('aria-expanded',String(!o))}
   const c=e.target.closest('[data-copy]');
@@ -3147,6 +3151,13 @@ document.addEventListener('keydown', function (e) {
   setTimeout(loopDrawer, 4500);
 })();
 </script>
+<script id="perf-js">
+/* نوقف حركات الأقسام البعيدة عن الشاشة */
+(function(){if(!('IntersectionObserver'in window))return;
+const io=new IntersectionObserver(L=>L.forEach(e=>{const off=!e.isIntersecting;e.target.classList.toggle('pz',off);
+ e.target.querySelectorAll('svg').forEach(v=>{try{off?v.pauseAnimations():v.unpauseAnimations()}catch(x){}})}),{rootMargin:'200px'});
+document.querySelectorAll('.gx-col.rk,#map').forEach(n=>io.observe(n))})();
+</script>
 <script id="nb-close">
 (function () {
   'use strict';
@@ -3263,36 +3274,43 @@ document.addEventListener('keydown', function (e) {
   if (!rack) return;
   var COOP = 'التدريب التعاوني — جامعة طيبة 2026';
   var GRAD = 'مشروع التخرج — محاكاة على Cisco Packet Tracer';
-  var STUD = 'مساعد دعم تقني — الكلية التقنية بالمدينة \u20662025–2026\u2069';
+  var STUD = 'مساعد دعم تقني — الكلية التقنية بالمدينة \u20662024–2026\u2069';
   var DIP = 'دبلوم تقنية شبكات الحاسب';
   /* محتوى البطاقات — عدّله هنا. posts هي معرّفات المنشورات (id) */
   var CARDS = [
     { name: 'لوحة التوصيل', role: 'التمديدات والربط الفيزيائي',
-      done: [['تركيب وتمديد أكثر من 10 نقاط شبكة وصناعة الكيابل', COOP],
-             ['تركيب وتشغيل أكثر من 30 كاميرا مراقبة ومعالجة مشاكل اتصالها', COOP]],
-      chips: ['Cabling', 'Network Points', 'CCTV / IP'], posts: [] },
+      done: [['تركيب واختبار أكثر من 15 نقطة شبكة وتجهيز أطراف الكيابل', COOP],
+             ['لحام الألياف الضوئية وتمديد الكيابل وتنظيم الكبائن', COOP],
+             ['تركيب وتشغيل وإصلاح أكثر من 40 كاميرا مراقبة', COOP]],
+      chips: ['Cabling', 'Fiber', 'Network Points', 'CCTV / IP'], posts: [] },
     { name: 'السويتش', role: 'تقسيم الشبكة وحماية منافذها',
       done: [['تطبيق VLAN و STP و Port Security', GRAD],
-             ['خبرة في سويتشات Cisco و Ruijie', 'من المهارات التقنية']],
-      chips: ['VLAN', '802.1Q', 'STP', 'Port Security', 'Ruijie'], posts: ['p6', 'p9'], project: true },
+             ['العمل على سويتشات Cisco وربطها', COOP],
+             ['خبرة في سويتشات Ruijie', 'من المهارات التقنية']],
+      chips: ['VLAN', '802.1Q', 'STP', 'Port Security', 'Ruijie'], posts: ['cisco-vlan-lab'], project: true },
     { name: 'الراوتر', role: 'التوجيه والبوابة الاحتياطية والصوت',
       done: [['تطبيق OSPF و HSRP', GRAD],
              ['إعداد VoIP و Dial Peer', GRAD],
-             ['تشخيص مشاكل اتصال وتشغيل 5 هواتف VoIP', COOP]],
-      chips: ['OSPF', 'HSRP', 'Subnetting', 'VoIP', 'Dial Peer'], posts: ['p4'], project: true },
+             ['العمل على راوترات Cisco', COOP],
+             ['تشخيص مشاكل اتصال وتشغيل أكثر من 5 هواتف VoIP', COOP]],
+      chips: ['OSPF', 'HSRP', 'Subnetting', 'VoIP', 'Dial Peer'], posts: ['osi-model-cheatsheet'], project: true },
     { name: 'الجدار الناري', role: 'أمن الشبكة والوصول',
       done: [['تطبيق IPSec VPN و AAA و SSH', GRAD],
+             ['العمل على جدار ناري Palo Alto', COOP],
              ['دورة Cisco Ethical Hacker', 'أكاديمية Cisco — يونيو 2026']],
-      chips: ['IPSec VPN', 'AAA', 'SSH', 'Wireshark', 'Nmap'], posts: ['p1'], project: true },
+      chips: ['Palo Alto', 'IPSec VPN', 'AAA', 'SSH', 'Wireshark', 'Nmap'], posts: ['firewall-placement-basics'], project: true },
     { name: 'السيرفر', role: 'الأنظمة والخدمات والأنظمة الافتراضية',
-      done: [['تطبيق خدمة DHCP', GRAD],
+      done: [['نشر خادمي NVR باستخدام Frigate على Docker مع MergerFS', COOP],
+             ['تهيئة السيرفرات', COOP],
+             ['تطبيق خدمة DHCP', GRAD],
              ['إدارة خوادم Windows و Linux', DIP],
              ['دورات Red Hat Linux (RHCSA)', '\u20662025–2026\u2069']],
-      chips: ['Linux', 'Fedora', 'Ubuntu', 'Bash', 'KVM', 'VMware', 'Hyper-V', 'Proxmox'], posts: ['p5', 'p8'] },
+      chips: ['Linux', 'Docker', 'Fedora', 'Ubuntu', 'Bash', 'KVM', 'VMware', 'Hyper-V', 'Proxmox'], posts: ['fedora-terminal-notes', 'python-networking-tools'] },
     { name: 'UPS', role: 'الدعم الفني: ما يُبقي الخدمة تعمل',
       done: [['تشخيص مشاكل الشبكة والدعم الفني للأجهزة والبرامج والأنظمة', STUD],
              ['المساندة في تشغيل وصيانة البنية التحتية التقنية', STUD],
-             ['توجيه المتدربين الجدد ودعمهم عملياً', STUD]],
+             ['تقديم دورات تقنية وإرشاد عملي لمتدربي التعاوني الجدد', STUD],
+             ['تطوير واختبار البرامج والمواقع وتطبيقات الويب', STUD]],
       chips: ['IT Support', 'Troubleshooting'], posts: [] }
   ];
 
@@ -3369,7 +3387,8 @@ document.addEventListener('keydown', function (e) {
       cb.dispatchEvent(new Event('change', { bubbles: true }));
       close();
     }));
-    var link = c.project && D.projects[0] && D.projects[0].link;
+    var grad = D.projects.filter(function (p) { return /تخرج/.test(p.title || ''); })[0];
+    var link = c.project && grad && grad.link;
     if (link && /^https?:/i.test(link)) {
       var a = el('a', 'rkm-btn', 'مشروع التخرج ↗');
       a.href = link; a.target = '_blank'; a.rel = 'noopener';
@@ -3995,7 +4014,7 @@ const TABS={
  i:()=>{const all=JSON.stringify({...D,assets:0});const ks=Object.keys(D.assets);
   return `<button type="button" data-a="clean">حذف كل الصور غير المستخدمة</button><div style="height:10px"></div>`+ks.map(k=>{const a=D.assets[k],u=new RegExp('asset:'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?![\\w\\-])').test(all);
   return `<div class="pnl-g">${/^image\//.test(a.type)?`<img src="${E(a.thumb||a.data)}" alt="">`:'<span>PDF</span>'}<div><b>${E(k)}</b><small>${(a.size/1024).toFixed(1)} KB · ${u?'مستخدمة':'غير مستخدمة'}</small>${u?'':`<button type="button" class="dng" data-a="rm" data-k="${E(k)}">حذف</button>`}</div></div>`}).join('')},
- e:()=>`${dirty()?'<p class="pnl-warn" style="color:#e0a030">⚠ تغييرات غير مصدّرة: ما زالت مسودة في هذا المتصفح فقط.</p>':''}<p>الحفظ التلقائي كمسودة في المتصفح مفعّل.</p><h4>تصدير الموقع</h4><div class="pnl-row" style="flex-wrap:wrap"><button type="button" data-a="xh">تصدير admin.html (بلوحة التحكم)</button><button type="button" data-a="xp">تصدير index.html (للنشر)</button></div><h4>البيانات</h4><div class="pnl-row" style="flex-wrap:wrap"><button type="button" data-a="jx">تصدير JSON</button><button type="button" data-a="ji">استيراد JSON</button><button type="button" data-a="rs">استعادة بيانات الملف الأصلية</button><button type="button" class="dng" data-a="dis">تجاهل المسودة</button></div>`
+ e:()=>`${dirty()?'<p class="pnl-warn" style="color:#e0a030">⚠ تغييرات غير مصدّرة: ما زالت مسودة في هذا المتصفح فقط.</p>':''}<p>الحفظ التلقائي كمسودة في المتصفح مفعّل.</p><h4>تصدير الموقع</h4><div class="pnl-row" style="flex-wrap:wrap"><button type="button" data-a="xh">تصدير admin.html (بلوحة التحكم)</button><button type="button" data-a="xz">تصدير سريع للنشر (ZIP)</button><button type="button" data-a="xp">تصدير index.html (ملف واحد)</button></div><h4>البيانات</h4><div class="pnl-row" style="flex-wrap:wrap"><button type="button" data-a="jx">تصدير JSON</button><button type="button" data-a="ji">استيراد JSON</button><button type="button" data-a="rs">استعادة بيانات الملف الأصلية</button><button type="button" class="dng" data-a="dis">تجاهل المسودة</button></div>`
 };
 const dr=document.createElement('aside');dr.className='pnl';dr.hidden=true;dr.dir='rtl';dr.setAttribute('data-rt','');
 dr.innerHTML='<div class="pnl-hd"><b>لوحة التحكم</b><span class="pnl-st"></span><button type="button" data-a="x">✕</button></div><div class="pnl-tabs">'+[['g','عام'],['p','المنشورات'],['j','المشاريع'],['m','الخريطة'],['n','الدفتر'],['a','الأرشيف'],['i','الصور'],['e','تصدير']].map(t=>`<button type="button" data-t="${t[0]}">${t[1]}</button>`).join('')+'</div><div class="pnl-body"></div>';
@@ -4051,6 +4070,7 @@ dr.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)r
  if(a==='clean'){const all=JSON.stringify({...D,assets:0});Object.keys(D.assets).forEach(k=>{if(!all.includes('asset:'+k))delete D.assets[k]});show();save();return}
  if(a==='xh'){exportHtml(false);return}
  if(a==='xp'){exportHtml(true);return}
+ if(a==='xz'){exportZip();return}
  if(a==='jx'){dl('site-data.json',JSON.stringify(D,null,1),'application/json');return}
  if(a==='ji'){const f=await pick('.json,application/json');if(f){try{const n=fit(JSON.parse(await f.text()));if(!n)throw 0;replaceAll(n);App.render();save();show()}catch(x){alert('ملف JSON غير صالح')}}return}
  if(a==='rs'){if(confirm('استعادة بيانات الملف الأصلية؟')){replaceAll(JSON.parse(ORIG));App.render();save();show()}return}
@@ -4069,6 +4089,23 @@ const snap=()=>JSON.stringify(D);
 let base=snap();
 const BASE0=JSON.stringify(JSON.parse(ORIG));base=BASE0;
 const dirty=()=>snap()!==base;
+/* التصدير السريع: كل صورة ملف مستقل داخل المجلد a فيتحمل عند الحاجة فقط */
+const CRC=(()=>{const t=new Uint32Array(256).map((_,n)=>{for(let i=0;i<8;i++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n});return b=>{let c=-1;for(let i=0;i<b.length;i++)c=t[(c^b[i])&255]^(c>>>8);return(c^-1)>>>0}})();
+function zip(files){const te=new TextEncoder(),parts=[],cd=[];let off=0;
+ const u=(...a)=>{const o=[];for(const[v,n]of a)for(let i=0;i<n;i++)o.push((v>>>(8*i))&255);return new Uint8Array(o)};
+ for(const[name,data]of files){const n=te.encode(name),c=CRC(data),h=u([0x04034b50,4],[20,2],[0,2],[0,2],[0,2],[33,2],[c,4],[data.length,4],[data.length,4],[n.length,2],[0,2]);
+  cd.push(u([0x02014b50,4],[20,2],[20,2],[0,2],[0,2],[0,2],[33,2],[c,4],[data.length,4],[data.length,4],[n.length,2],[0,2],[0,2],[0,2],[0,2],[0,4],[off,4]),n);
+  parts.push(h,n,data);off+=h.length+n.length+data.length}
+ const size=cd.reduce((a,b)=>a+b.length,0),end=u([0x06054b50,4],[0,2],[0,2],[files.length,2],[files.length,2],[size,4],[off,4],[0,2]);
+ return new Blob([...parts,...cd,end],{type:'application/zip'})}
+function exportZip(){try{const html=build(true),m=/<script\b[^>]*\bid="site-data"[^>]*>/.exec(html),i=m.index+m[0].length,j=html.indexOf(CLOSE,i),d=JSON.parse(html.slice(i,j)),files=[],seen={};
+ const out=url=>{if(!/^data:[^;,]+;base64,/.test(url||''))return url;const b=Uint8Array.from(atob(url.slice(url.indexOf(',')+1)),c=>c.charCodeAt(0)),
+  ext=(url.slice(5,url.indexOf(';')).split('/')[1]||'bin').replace('jpeg','jpg').replace('svg+xml','svg'),name='a/'+CRC(b).toString(16)+'-'+b.length+'.'+ext;
+  if(!seen[name]){seen[name]=1;files.push([name,b])}return name};
+ for(const a of Object.values(d.assets||{})){a.data=out(a.data);if(a.thumb)a.thumb=out(a.thumb)}
+ files.unshift(['index.html',new TextEncoder().encode(html.slice(0,i)+JSON.stringify(d).replace(/</g,'\\u003c')+html.slice(j))]);
+ const l=document.createElement('a');l.href=URL.createObjectURL(zip(files));l.download='site.zip';l.click();setTimeout(()=>URL.revokeObjectURL(l.href),4000);status('تم إنشاء site.zip ✓')
+ }catch(x){alert('تعذّر التصدير: '+x.message)}}
 function build(publish){
  let s=window.__SRC;
  if(typeof s!=='string'||!s)throw new Error('لا توجد لقطة للمصدر (capture-js)');
@@ -4112,7 +4149,7 @@ function park(){
  for(let i=0;i<20;i++){
   const a=Math.random()*Math.PI*2,r=90+Math.random()*70,px=mx+Math.cos(a)*r,py=my+Math.sin(a)*r;
   if(px>40&&px<innerWidth-40&&py>40&&py<innerHeight-40){tx=px;ty=py;return}}}
-let tx=0,ty=0,x=0,y=0,vx0=0,vy0=0,tilt=0,raf=0,last=0,seen=false,parked=false,inside=false,speed=0,prevT=0;
+let parkAt=0,tx=0,ty=0,x=0,y=0,vx0=0,vy0=0,tilt=0,raf=0,last=0,seen=false,parked=false,inside=false,speed=0,prevT=0;
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 /* تخميد حرج: يتسارع ويتباطأ بنعومة دون قفزات أو ارتداد */
 function damp(c,t,v,dt){
@@ -4131,6 +4168,7 @@ function frame(t){
  beam.style.width=len+'px';beam.style.height=bh+'px';
  beam.style.transform=`translate3d(${x}px,${by}px,0) rotate(${Math.atan2(vy,vx)}rad) translateY(-50%)`;
  spot.style.transform=`translate3d(${mx}px,${my}px,0)`;
+ if(parked&&performance.now()-parkAt>5000&&Math.abs(tx-x)<1&&Math.abs(ty-y)<1){raf=0;return}
  raf=requestAnimationFrame(frame)}
 /* فوق المؤشر باليمين، ولا يخرج عن الشاشة */
 const follow=()=>{tx=clamp(mx+52,36,innerWidth-36);ty=clamp(my-52,36,innerHeight-36)};
@@ -4144,7 +4182,7 @@ addEventListener('pointermove',e=>{
  if(inside&&!parked&&gap<120)speed+=(Math.min(4000,moved*1000/Math.max(gap,8))-speed)*.35;
  mx=e.clientX;my=e.clientY;parked=false;follow();
  if(!inside){inside=true;if(!seen){seen=true}x=tx;y=ty;vx0=vy0=0}
- clearTimeout(idle);idle=setTimeout(()=>{parked=true;park()},2500);
+ clearTimeout(idle);idle=setTimeout(()=>{parked=true;parkAt=performance.now();park()},2500);
  all.forEach(n=>n.classList.add('on'));if(!raf){last=performance.now();raf=requestAnimationFrame(frame)}},{passive:true});
 document.documentElement.addEventListener('mouseleave',()=>{inside=false;clearTimeout(idle);all.forEach(n=>n.classList.remove('on'))});
 })();
